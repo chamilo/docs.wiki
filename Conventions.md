@@ -24,17 +24,19 @@ In the future, we might add more separation between icons and screenshots, for e
 
 ## Icons format
 
-For all icons to be inserted in the documentation, we ask you to try and use icons in the SVG format (if you import them from Chamilo 1.11, you will find most icons are available in the SVG format in main/img/icons/svg/).
+For all icons to be inserted in the documentation, we would love to use icons in the SVG format (if you import them from Chamilo 1.11, you will find most icons are available in the SVG format in main/img/icons/svg/) but sadly, Gitbook (which we use to display our manuals) does not support SVG resizing well enough, so temporarily, we use the PNG format in 32px width, resized to 20px through img tags (see below).
+
+If you absolutely want to use SVG, please be aware that the default of SVG icons in Chamilo will usually display them in ~128px width and height, which requires your icon to be shown outside of the text block (which can still work).
 
 ## Icons size
 
-For icons inserted inside a block of text, please use a size of 20px.
+For icons inserted inside a block of text, please use a size of 20px as otherwise they show up too big on most displays.
 
 ## Icons tags
 
-When using SVG, one issue that might arise is that it is not well sized initially and you might need to force resizing, which you cannot do in the Markdown format. To avoid this issue, please use the following HTML format:
+When using SVG or PNG, one issue that might arise is that it is not well sized initially and you might need to force resizing, which you cannot do in the Markdown format. To avoid this issue, please use the following HTML format:
 ```
-<img src="../../.gitbook/assets/folder.svg" width="20" style="margin-bottom:-3px;">
+<img src="../../.gitbook/assets/folder.png" width="20" style="margin-bottom:-3px;">
 ```
 The margin-bottom and width part is specific to icons inserted inside a block of text. You don't need these if the icon is shown by itself in a block.
 
