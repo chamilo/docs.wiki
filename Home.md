@@ -2,6 +2,10 @@ Welcome to the Chamilo Documentation wiki!
 
 If you'd like to start helping make Chamilo's documentation better, here are a few bits of information and some conventions to help you out.
 
+# Documentation conventions
+
+* [[Conventions]]
+
 # Branches
 
 This project is divided into branches. Branches are simply different versions of the documentation, which try to follow closely the Chamilo software's versions.
@@ -19,6 +23,3 @@ So the English guide for Chamilo is the default, so it will reside in branch "1.
 
 *In short*, depending on what guide you want to contribute to, you should first identify your branch, then check "https://docs.chamilo.org/", select your guide version and language there (in the upper left menu), then identify the page you want to update, find the corresponding page here on Github and submit changes.
 
-# Documenting conventions
-
-* [[Conventions]]
