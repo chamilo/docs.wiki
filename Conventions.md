@@ -68,7 +68,7 @@ _Illustration 91-9: Export results_
 
 {Some more text}
 ```
-Please make sure you leave *one blank line before* the image tag, *one blank line between* the image tag and the legend, and *one blank line after* the legend and before any following text.
+Please make sure you leave *one blank line before* the image tag, *one blank line between* the image tag and the legend, and *one blank line after* the legend and before any following text. If you don't do it this way, the screenshot and the legend will appear next to one another on https://docs.chamilo.org, considerably reducing the size of the screenshot and making it practically useless in its offline form.
 
 
 Considering the fact there is no global management of images, and despite the fact that you will find most historical files contain numbering, we ask you NOT TO NUMBER your illustrations, as it only generates issues when inserting a new block somewhere.
