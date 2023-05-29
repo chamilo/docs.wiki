@@ -47,6 +47,10 @@ Considering icons are only a visual helper for people who *will* use those icons
 Please try to use same icon names as in Chamilo.
 If, for some reason, this is a new icon, please use lowercase split by underscores.
 
+*DO NOT* use parenthesis and spaces.
+
+*AVOID* using numbers if possible.
+
 ## Screenshots format
 
 Please use the PNG format. Alternatively, you can use the WebP format, but PNG is just fine and better supported for most uses.
