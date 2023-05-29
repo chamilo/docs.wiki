@@ -60,8 +60,16 @@ For screenshots, please resize your screenshots to 1200px width. We also invite 
 Screenshots are inserted in a pretty standard Markdown format like the following. We use an "Illustration" label directly stuck to the screenshot tag to ensure it is associated with the image. Gitbook seems to have a hard time showing these properly, but this is consistent in the Markdown format. The same title as is inside the Illustration suffix can be used as "Alt" at the beginning of the tag.
 
 ```
-![](../../.gitbook/assets/test_report_export_csv.png)_Illustration 91-9: Export results_
+{Some text}
+
+![](../../.gitbook/assets/test_report_export_csv.png)
+
+_Illustration 91-9: Export results_
+
+{Some more text}
 ```
+Please make sure you leave *one blank line before* the image tag, *one blank line between* the image tag and the legend, and *one blank line after* the legend and before any following text.
+
 
 Considering the fact there is no global management of images, and despite the fact that you will find most historical files contain numbering, we ask you NOT TO NUMBER your illustrations, as it only generates issues when inserting a new block somewhere.
 
