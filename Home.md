@@ -2,9 +2,8 @@ Welcome to the Chamilo Documentation wiki!
 
 If you'd like to start helping make Chamilo's documentation better, here are a few bits of information and some conventions to help you out.
 
-# Documentation conventions
-
-* [[Conventions]]
+* Documenting [[Conventions]]
+* [[Release procedure]]
 
 # Branches
 
