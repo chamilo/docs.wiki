@@ -12,3 +12,8 @@ php scripts/translate-docs.php --from 2.x-v1 {fr_FR}
 git checkout 2.x-fr && rsync -av translated/fr_FR/ ./ && git add -A -- ':!translated/'
 git checkout 2.x
 ```
+
+If any single file failed, use the --single-file option:
+```
+php scripts/translate-docs.php --force --single-file teacher-guide/assessing-learners/exercises.md fr_FR
+```
