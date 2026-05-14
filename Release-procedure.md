@@ -10,7 +10,9 @@ mkdir translated
 php scripts/translate-docs.php --from 2.x-v1 {fr_FR}
 # create the language-specific branch if necessary with git checkout -b 2.x-{lang}
 #git checkout 2.x-fr && rsync -av translated/fr_FR/ ./ && git add -A -- ':!translated/'
-git checkout 2.x-fr && rsync -av translated/fr_FR/ ./ && git commit -m "Translation from en" README.md SUMMARY.md admin-guide developer-guide teacher-guide
+git checkout 2.x-fr
+rsync -av translated/fr_FR/ ./
+git commit -m "Translation from en" README.md SUMMARY.md admin-guide developer-guide teacher-guide
 git push origin 2.x-fr
 git tag -a 2.x-fr-v1 -m "New translation from 2.x-v1"
 git push origin 2.x-fr-v1
